@@ -13,9 +13,8 @@ This repository provides an OpenCore-based Hackintosh configuration for the **HP
 | **Ports**        | USB Type-A & Type-C (Data) - Working                         |
 | **Audio**        | Output (Speakers/Jack) - Working; Mic Input - Issues         |
 | **Peripherals**  | Keyboard & Trackpad (I2C) - Working with Gestures            |
-| **Battery**      | ❌ Not working (Currently under debugging)                    |
+| **Battery**      | ✅ Working (Battery percentage and charging status recognized)|
 
 ## Known Issues
 * **AirDrop**: Not supported on Intel wireless hardware.
-* **Battery Status**: Battery percentage and charging status are not recognized yet.
 * **Video Out**: HDMI/DP ports are likely wired to the dGPU and will not work.

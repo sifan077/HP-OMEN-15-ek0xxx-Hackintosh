@@ -15,6 +15,7 @@
 | **声卡 (Audio)** | Realtek High Definition Audio (ALC245) | ⚠️ 输出正常 / 输入待优化           |
 | **网卡 (Wi-Fi)** | Intel Wi-Fi 6 AX201 160MHz             | ✅ 正常                            |
 | **蓝牙 (BT)**    | Intel Bluetooth                        | ✅ 正常                            |
+| **电池 (Battery)**| 电池管理                               | ✅ 已驱动                          |
 | **以太网**       | Realtek Gaming GbE Family Controller   | ✅ 正常                            |
 | **硬盘**         | KIOXIA 512GB + Samsung 970 EVO 500GB   | ✅ 正常 (支持 NVMe)                |
 
@@ -25,11 +26,11 @@
 * **Type-C 接口**：数据传输正常。
 * **音频输出**：内置扬声器和 3.5mm 耳机接口输出正常。
 * **键盘 & 触摸板**：支持多指手势及系统快捷键调节。
+* **电池**：已正常驱动，可识别电量百分比及充电状态。
 * **睡眠/唤醒**：睡眠与唤醒功能基本正常。
 
 ## ❌ 不工作或存在问题 (Known Issues)
 
-* **电池显示**：⚠️ 目前尚未驱动，无法识别电量百分比及充电状态。
 * **音频输入 (Internal Mic)**：内置麦克风暂时无法识别。
 * **隔空投送 (AirDrop)**：受限于 Intel 原装网卡硬件，无法开启原生 AirDrop。
 * **独显 (RTX 2060)**：已通过屏蔽处理以节省电量并减少发热。
@@ -37,5 +38,4 @@
 
 ## 📅 下一步计划
 
-- [ ] 修复电池驱动：尝试添加 `ECEnabler.kext` 或针对 HP OMEN 的电池补丁。
 - [ ] 优化音频输入：测试不同的声卡 Layout ID。
